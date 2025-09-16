@@ -122,10 +122,10 @@ mcp-tweetbot/
 
 ## 🧑‍💻 Author
 
-**Made with ❤️ by Devansh Singh**
+**Made with ❤️ by Praharshitha Bandla**
 
-- 📧 Email: [devanshsingh1974@gmail.com](mailto:devanshsingh1974@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/devanshsingh2006](https://www.linkedin.com/in/devanshsingh2006)
+- 📧 Email: [praharshitha35@gmail.com](mailto:praharshitha35@gmail.com)  
+- 💼 LinkedIn: [linkedin.com/in/praharshithabandla2006](https://www.linkedin.com/in/praharshithabandla2006/)
 
 ---
 
